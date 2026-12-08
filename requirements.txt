@@ -4,4 +4,5 @@ scipy>=1.13
 scikit-learn>=1.5
 matplotlib>=3.9
 seaborn>=0.13
+catboost==1.2.10
 jupyter
